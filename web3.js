@@ -1,14 +1,14 @@
 // Web3 provider configuration for NexusChain
 const NEXUSCHAIN_TESTNET = {
-    chainId: '0x8ac',
-    chainName: 'NexusChain Testnet',
+    chainId: '3940',
+    chainName: 'Nexus Testnet',
     nativeCurrency: {
         name: 'Nexus',
-        symbol: 'NEXUS',
+        symbol: 'NEX',
         decimals: 18
     },
-    rpcUrls: ['https://rpc.testnet.nexuschain.io'],
-    blockExplorerUrls: ['https://scan.testnet.nexuschain.io/']
+    rpcUrls: ['https://nexus-testnet.g.alchemy.com/public'],
+    blockExplorerUrls: ['https://testnet3.explorer.nexus.xyz/']
 };
 
 async function configureWeb3() {
@@ -74,4 +74,5 @@ function updateStatus(status) {
         statusElement.className += 'bg-secondary text-white';
     }
 }
+
 
