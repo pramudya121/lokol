@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NexusChain Battle Game</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        .game-container {
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+            background-color: #f8f9fa;
+        }
+        .player-card {
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            background-color: white;
+        }
+        .player1 {
+            border-left: 5px solid #0d6efd;
+        }
+        .player2 {
+            border-left: 5px solid #dc3545;
+        }
+        .health-bar {
+            height: 30px;
+            margin-top: 10px;
+            border-radius: 5px;
+            overflow: hidden;
+        }
+        .health-fill {
+            height: 100%;
+            transition: width 0.5s ease;
+        }
+        #logs {
+            height: 200px;
+            overflow-y: auto;
+            background-color: #212529;
+            color: white;
+            padding: 10px;
+            border-radius: 5px;
+            font-family: monospace;
+        }
+    </style>
+</head>
+<body>
+    <div class="container game-container">
+        <h1 class="text-center mb-4">⚔️ NexusChain Battle Game ⚔️</h1>
+        
+        <div class="row mb-4">
+            <div class="col-md-6 player-card player1">
+                <h3>Player 1</h3>
+                <div>Address: <span id="player1Address">-</span></div>
+                <div>Health: <span id="player1Health">100</span></div>
+                <div class="health-bar bg-secondary">
+                    <div id="player1HealthBar" class="health-fill bg-primary" style="width: 100%"></div>
+                </div>
+            </div>
+            <div class="col-md-6 player-card player2">
+                <h3>Player 2</h3>
+                <div>Address: <span id="player2Address">-</span></div>
+                <div>Health: <span id="player2Health">100</span></div>
+                <div class="health-bar bg-secondary">
+                    <div id="player2HealthBar" class="health-fill bg-danger" style="width: 100%"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="d-flex justify-content-center gap-3 mb-4">
+            <button id="connectWallet" class="btn btn-primary">Connect Wallet</button>
+            <button id="joinGame" class="btn btn-success" disabled>Join Battle</button>
+            <button id="attackBtn" class="btn btn-danger" disabled>Attack!</button>
+            <button id="refreshBtn" class="btn btn-info">Refresh Status</button>
+        </div>
+
+        <div class="mb-3">
+            <h4>Game Status: <span id="gameStatus" class="badge bg-warning text-dark">Waiting Players</span></h4>
+        </div>
+
+        <div class="mb-3">
+            <h5>Battle Logs:</h5>
+            <div id="logs"></div>
+        </div>
+    </div>
+
+    <script src="web3.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
+

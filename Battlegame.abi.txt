@@ -1,0 +1,136 @@
+[
+    {
+        "inputs": [],
+        "stateMutability": "nonpayable",
+        "type": "constructor"
+    },
+    {
+        "inputs": [],
+        "name": "attack",
+        "outputs": [],
+        "stateMutability": "nonpayable",
+        "type": "function"
+    },
+    {
+        "inputs": [],
+        "name": "battleState",
+        "outputs": [
+            {
+                "internalType": "enum BattleGame.BattleState",
+                "name": "",
+                "type": "uint8"
+            }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+    },
+    {
+        "inputs": [],
+        "name": "gameId",
+        "outputs": [
+            {
+                "internalType": "uint256",
+                "name": "",
+                "type": "uint256"
+            }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+    },
+    {
+        "inputs": [],
+        "name": "getBattleState",
+        "outputs": [
+            {
+                "internalType": "address",
+                "name": "p1",
+                "type": "address"
+            },
+            {
+                "internalType": "uint256",
+                "name": "p1Health",
+                "type": "uint256"
+            },
+            {
+                "internalType": "address",
+                "name": "p2",
+                "type": "address"
+            },
+            {
+                "internalType": "uint256",
+                "name": "p2Health",
+                "type": "uint256"
+            },
+            {
+                "internalType": "enum BattleGame.BattleState",
+                "name": "state",
+                "type": "uint8"
+            }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+    },
+    {
+        "inputs": [],
+        "name": "joinGame",
+        "outputs": [],
+        "stateMutability": "nonpayable",
+        "type": "function"
+    },
+    {
+        "inputs": [],
+        "name": "player1",
+        "outputs": [
+            {
+                "internalType": "address",
+                "name": "playerAddress",
+                "type": "address"
+            },
+            {
+                "internalType": "uint256",
+                "name": "health",
+                "type": "uint256"
+            },
+            {
+                "internalType": "uint256",
+                "name": "strength",
+                "type": "uint256"
+            },
+            {
+                "internalType": "bool",
+                "name": "isReady",
+                "type": "bool"
+            }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+    },
+    {
+        "inputs": [],
+        "name": "player2",
+        "outputs": [
+            {
+                "internalType": "address",
+                "name": "playerAddress",
+                "type": "address"
+            },
+            {
+                "internalType": "uint256",
+                "name": "health",
+                "type": "uint256"
+            },
+            {
+                "internalType": "uint256",
+                "name": "strength",
+                "type": "uint256"
+            },
+            {
+                "internalType": "bool",
+                "name": "isReady",
+                "type": "bool"
+            }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+    }
+]
